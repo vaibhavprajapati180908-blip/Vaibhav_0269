@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 8 - Flexbox Student Profile Card</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 20px;
+background: #f9f9f9;
+}
+h2 {
+text-align: center;
+}
+.container {
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+gap: 20px;
+flex-wrap: wrap;
+}
+.card {
+background: #fff;
+border-radius: 8px;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+width: 220px;
+text-align: center;
+padding: 16px;
+}
+.avatar {
+width: 70px;
+height: 70px;
+background: #007bff;
+color: #fff;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 20px;
+margin: 0 auto 12px;
+overflow: hidden;
+}
+.avatar img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+.name {
+font-weight: bold;
+font-size: 18px;
+}
+.detail {
+font-size: 14px;
+color: #555;
+margin: 2px 0;
+}
+</style>
+</head>
+<body>
+<h2>Student Profile Cards</h2>
+<div class="container">
+<div class="card">
+<div class="avatar">
+<img src="https://media.wallpics.app/images/2026/08/11/pfp_orig_46824_5041c8ea.png"
+alt="Shaurya Keshari">
+</div>
+<div class="name">Shaurya Keshari</div>
+<div class="detail">B.Tech - ELCE</div>
+<div class="detail">Roll No: 2026B02310043</div>
+<div class="detail">1st Year</div>
+</div>
+<div class="card">
+<div class="avatar">
+<img src="https://avatarfiles.alphacoders.com/201/thumb-350-201487.webp" alt="Saumya
+Singh">
+</div>
+<div class="name">Saumy Singh</div>
+<div class="detail">B.Tech - IT</div>
+<div class="detail">Roll No: 2026B02310127</div>
+<div class="detail">1st Year</div>
+</div>
+<div class="card">
+<div class="avatar">
+<img src="https://avatarfiles.alphacoders.com/285/285049.jpg" alt="Vaibhav Prajapati">
+</div>
+<div class="name">Vaibhav Prajapati</div>
+<div class="detail">B.Tech - DS</div>
+<div class="detail">Roll No: 2026B15410269</div>
+<div class="detail">1st Year</div>
+</div>
+<div class="card">
+<div class="avatar">
+<img src="https://i.pinimg.com/736x/39/6b/2b/396b2bc098e257b4df1f8bede0e5dd6b.jpg"
+alt="Ranveer Singh">
+</div>
+<div class="name">Ranveer Singh </div>
+<div class="detail">B.Tech - AIML</div>
+<div class="detail">Roll No: 2026B025310219</div>
+<div class="detail">1st Year</div>
+</div>
+</div>
+<div style="text-align: left; font-size: 11px;">
+<h3>Name: vaibhav kumar gola</h3>
+<h3> addmission number: 2026B15410269</h3>
+<h3>Course: B.Tech, branch: CSE DS-3</h3>
+</div>
+</body>
+</html>
